@@ -24,9 +24,9 @@ SH VPN یک کلاینت ویندوزی مدرن با رابط کاربری تی
 
 | بخش | توضیح |
 |---|---|
-| `src/SHVpn.Core` | مدل‌ها، پارس‌کنندهٔ همهٔ قالب‌های کانفیگ و ساب، مبدل کانفیگ هسته‌ها، دریافت امن ساب‌های تودرتو با محدودیت حجم/زمان و محافظت SSRF |
-| `src/SHVpn.App` | رابط کاربری WPF، مدیریت هسته‌ها، پایگاه دادهٔ SQLite، ذخیره‌سازی رمز شده با DPAPI، تست سرعت و آمار |
-| `src/SHVpn.Tests` | تست‌های خودکار پارس، تبدیل و قالب‌های پنل‌ها |
+| `SHVpn.Core` | مدل‌ها، پارس‌کنندهٔ همهٔ قالب‌های کانفیگ و ساب، مبدل کانفیگ هسته‌ها، دریافت امن ساب‌های تودرتو با محدودیت حجم/زمان و محافظت SSRF |
+| `SHVpn.App` | رابط کاربری WPF، مدیریت هسته‌ها، پایگاه دادهٔ SQLite، ذخیره‌سازی رمز شده با DPAPI، تست سرعت و آمار |
+| `SHVpn.Tests` | تست‌های خودکار پارس، تبدیل و قالب‌های پنل‌ها |
 
 فناوری‌ها: **C# ‎.NET 8**، **WPF**، **SQLite**، **Windows DPAPI** و هسته‌های رسمی Mihomo، sing-box و Xray.
 
@@ -55,7 +55,7 @@ SH VPN یک کلاینت ویندوزی مدرن با رابط کاربری تی
 ## 🛠️ ساخت از سورس
 
 ```powershell
-dotnet publish src/SHVpn.App -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish SHVpn.App -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 ```
 
 نیازمندی‌ها: Windows 10/11 نسخهٔ ۶۴ بیتی و ‎.NET 8 SDK برای ساخت.

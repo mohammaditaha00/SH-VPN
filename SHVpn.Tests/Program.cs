@@ -1,0 +1,22 @@
+using X9;
+int fail=0;void T(bool c,string m){Console.WriteLine((c?"PASS ":"FAIL ")+m);if(!c)fail++;}
+var links=new List<string>();
+foreach(var f in Directory.GetFiles(args.Length>0?args[0]:".","*.txt"))links.AddRange(P1.Links(File.ReadAllText(f)));
+var nodes=P1.Many(links);
+Console.WriteLine($"links={links.Count} nodes={nodes.Count}");
+foreach(var g in nodes.GroupBy(n=>n.p))Console.WriteLine(g.Key+"="+g.Count());
+T(nodes.Count>150,"parse subs");
+T(nodes.Any(n=>n.p=="hysteria2"),"hysteria2");
+T(nodes.Any(n=>n.p=="aether"),"aether");
+var mh=nodes.Where(C1.MihomoOk).Take(20).ToList();
+var yaml=C1.Mihomo(mh,17890,19090,"s","n0",false,true,"cloudflare");
+T(yaml.Contains("proxies:")&&yaml.Contains("SEL"),"mihomo yaml");
+T(C1.SingBox(mh,17891,19091,"s",true).Contains("selector"),"singbox json");
+var vl=nodes.FirstOrDefault(n=>n.p=="vless");
+T(vl==null||C1.Xray(vl,17892)!=null,"xray json");
+T(P1.Parse("ss://invalid")==null,"invalid rejected");
+T(P1.Links(Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes("vless://11111111-1111-1111-1111-111111111111@1.2.3.4:443#x"))).Count==1,"base64 list");
+Console.WriteLine(fail==0?"ALL OK":"FAILURES "+fail);
+File.WriteAllText("/tmp/m.yaml",C1.Mihomo(nodes.Where(C1.MihomoOk).Take(700).ToList(),17890,19090,"s","n0",false,true,"cloudflare"));
+File.WriteAllText("/tmp/s.json",C1.SingBox(nodes.Take(80).ToList(),17891,19091,"s",true));
+return fail;

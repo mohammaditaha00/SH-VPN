@@ -1,0 +1,5 @@
+<Application x:Class="X9.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <FontFamily x:Key="F1">pack://application:,,,/Assets/fonts/#Vazirmatn</FontFamily>
+  </Application.Resources>
+</Application>

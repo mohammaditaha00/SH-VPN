@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SH VPN</AssemblyName>
+    <RootNamespace>X9</RootNamespace>
+    <Version>1.3.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SHVpn.Core/SHVpn.Core.csproj" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="MaxMind.Db" Version="4.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\bg.jpg" />
+    <Resource Include="Assets\globe.png" />
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\countries.json" />
+    <Resource Include="Assets\flags\*.png" />
+    <Resource Include="Assets\fonts\*.ttf" />
+    <EmbeddedResource Include="Assets\cores.zip" />
+    <EmbeddedResource Include="Assets\geo.mmdb.gz" />
+  </ItemGroup>
+</Project>
