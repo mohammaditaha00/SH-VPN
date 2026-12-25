@@ -1,0 +1,4 @@
+  Determining projects to restore...
+  Restored /home/hatch/workspace/SHVpn/src/SHVpn.Setup/SHVpn.Setup.csproj (in 417 ms).
+  SHVpn.Setup -> /home/hatch/workspace/SHVpn/src/SHVpn.Setup/bin/Release/net8.0-windows/win-x64/SH-VPN-Setup.dll
+  SHVpn.Setup -> /home/hatch/workspace/SHVpn/src/SHVpn.Setup/bin/Release/net8.0-windows/win-x64/publish/

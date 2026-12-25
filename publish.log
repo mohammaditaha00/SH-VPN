@@ -1,0 +1,8 @@
+  Determining projects to restore...
+  Restored /home/hatch/workspace/SHVpn/src/SHVpn.App/SHVpn.App.csproj (in 476 ms).
+  Restored /home/hatch/workspace/SHVpn/src/SHVpn.Core/SHVpn.Core.csproj (in 476 ms).
+  SHVpn.Core -> /home/hatch/workspace/SHVpn/src/SHVpn.Core/bin/Release/net8.0/SHVpn.Core.dll
+/home/hatch/workspace/SHVpn/src/SHVpn.App/Ui.cs(42,3): warning CS0162: Unreachable code detected [/home/hatch/workspace/SHVpn/src/SHVpn.App/SHVpn.App.csproj]
+/home/hatch/workspace/SHVpn/src/SHVpn.App/MainWindow.xaml.cs(14,78): warning CS0169: The field 'MainWindow.durTx' is never used [/home/hatch/workspace/SHVpn/src/SHVpn.App/SHVpn.App.csproj]
+  SHVpn.App -> /home/hatch/workspace/SHVpn/src/SHVpn.App/bin/Release/net8.0-windows/win-x64/SH VPN.dll
+  SHVpn.App -> /home/hatch/workspace/SHVpn/src/SHVpn.App/bin/Release/net8.0-windows/win-x64/publish/

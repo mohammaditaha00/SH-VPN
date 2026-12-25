@@ -1,0 +1,13 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  SHVpn.Core -> /home/hatch/workspace/SHVpn/src/SHVpn.Core/bin/Release/net8.0/SHVpn.Core.dll
+/home/hatch/workspace/SHVpn/src/SHVpn.App/MainWindow.xaml.cs(14,78): warning CS0169: The field 'MainWindow.durTx' is never used [/home/hatch/workspace/SHVpn/src/SHVpn.App/SHVpn.App.csproj]
+  SHVpn.App -> /home/hatch/workspace/SHVpn/src/SHVpn.App/bin/Release/net8.0-windows/win-x64/SH VPN.dll
+
+Build succeeded.
+
+/home/hatch/workspace/SHVpn/src/SHVpn.App/MainWindow.xaml.cs(14,78): warning CS0169: The field 'MainWindow.durTx' is never used [/home/hatch/workspace/SHVpn/src/SHVpn.App/SHVpn.App.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.56
